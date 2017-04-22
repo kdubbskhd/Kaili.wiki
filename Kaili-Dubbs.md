@@ -7,4 +7,4 @@ Family: Lorraine Dubbs,mom ,Bradley Dubbs, dad, Lianne Dubbs, sister, Meili Dubb
 
 
 
-    Ever since her family moved stuff has been hard. Then when she gets into  her third year at Hogwarts she then relizes that she likes Anelio Russo. He's her future boyfriend and husband.
+     Then when she gets into  her third year at Hogwarts she then relizes that she likes Anelio Russo. He's her future boyfriend and husband.
